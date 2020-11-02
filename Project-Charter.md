@@ -29,9 +29,9 @@ The project leader is Ayam Ajmera. The project leader was appointed because he h
 # Project Team Members
 
 The project team members and their respective roles are:
-- Ayam Vipul Ajmera (Scrum Master & Developer, Tester) - Unity design, Documents
-- Russel Oetomo (Scrum Team member, Developer, Tester, Document Controller, Tech Analyst) - Unity design, Documents
-- Ting Lan (Scrum Team member, Developer, Business Analyst, Document Controller) - Unity design, Documents, BGM
+- ***Ayam Vipul Ajmera (Scrum Master & Developer, Tester)*** - Unity design, Documents
+- ***Russel Oetomo (Scrum Team member, Developer, Tester, Document Controller, Tech Analyst)*** - Unity design, Documents
+- ***Ting Lan (Scrum Team member, Developer, Business Analyst, Document Controller)*** - Unity design, Documents, BGM
 
 # Project Methodology and Approach
 
@@ -45,7 +45,7 @@ The team will conduct weekly meetings with the Product owner to get feedback on 
 
 The scope of the project has been defined in the Creative Concept template. All the proposed changes that are out of the scope that is mentioned in the template will be discussed, reviewed and then approved or rejected by the project team. 
 
-Ayam Ajmera will be responsible for handling all the project approach related tasks, like setting goals for each sprint, helping the development team to create the product, facilitate meetings with the team and product owner. He will also be involved in developing and testing the features that are listed in the Product backlog. Russel Oetomo will be responsible for development and testing of the features that are listed in the Product backlog. Ting Lan will be responsible for development and testing of the features and development of the background music and effects that will be used in the product.
+**Ayam Ajmera** will be responsible for handling all the project approach related tasks, like setting goals for each sprint, helping the development team to create the product, facilitate meetings with the team and product owner. He will also be involved in developing and testing the features that are listed in the Product backlog. **Russel Oetomo** will be responsible for development and testing of the features that are listed in the Product backlog. **Ting Lan** will be responsible for development and testing of the features and development of the background music and effects that will be used in the product.
 
 # Project Scope & Deliverables
 
