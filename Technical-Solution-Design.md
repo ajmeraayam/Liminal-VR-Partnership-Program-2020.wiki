@@ -39,19 +39,19 @@ We used two different software for background music used in the game. FL studio 
 
 ## F5 - Score handling
 
-![Score handling](Images/ScoreHandling.png)
+![Score handling](Images/ScoreHandlingFC.png)
 
 ## F6 - Level handling
 
-![Level handling](Images/LevelHandling.png)
+![Level handling](Images/LevelHandlingFC.png)
 
 ## F7 - Recipe completion timer
 
-![Recipe completion timer](Images/RecipeCompletion.png)
+![Recipe completion timer](Images/RecipeCompletionFC.png)
 
 ## F8 - Recipe disappear timer
 
-![Recipe disappear timer](Images/RecipeDisappear.png)
+![Recipe disappear timer](Images/RecipeDisappearFC.png)
 
 ## F9 - Gameplay Instructions
 
