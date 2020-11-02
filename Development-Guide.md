@@ -106,6 +106,7 @@ After attaching this script, you can run the script in the game. When you press 
 
 
 # References
+
 [1]: https://unity3d.com/get-unity/download/archive
 [2]: https://github.com/LiminalVR/LiminalSdk-UnityPackage
 [3]: https://www.oculus.com/quest/
@@ -114,7 +115,11 @@ After attaching this script, you can run the script in the game. When you press 
 
 [1]. Unity Technologies, Unity download archive, viewed 12 October 2020, 
 <https://unity3d.com/get-unity/download/archive>
+
 [2]. Liminal VR, Liminal SDK Unity Package, viewed 12 October 2020, <https://github.com/LiminalVR/LiminalSdk-UnityPackage>
+
 [3]. Oculus (Facebook Technologies LLC), Oculus Quest, viewed 12 October 2020, <https://www.oculus.com/quest/>
+
 [4]. SideQuest website, viewed 12 October 2020, <https://sidequestvr.com/>
+
 [5]. Liminal VR, Liminal Platform, viewed 12 October 2020, <https://liminalvr.com/liminal-platform/> 
