@@ -1,3 +1,5 @@
+The wiki is a guide through for this project with all the sections listed below
+
 1. [Project Charter](Project-Charter)
 2. [Issue and Risk Register](Issue-and-Risk-Register)
 3. [Product Backlog](Product-Backlog)
