@@ -1,3 +1,22 @@
+- [Introduction](#introduction)
+- [Technical Environment](#technical-environment)
+- [System Architecture](#system-architecture)
+- [Functionalities](#functionalities)
+  - [F1 - Generate new recipe](#f1---generate-new-recipe)
+  - [F2 - Display recipe](#f2---display-recipe)
+  - [F3 - Ingredient and Ladle Animation](#f3---ingredient-and-ladle-animation)
+  - [F4 - Responding to recipe actions](#f4---responding-to-recipe-actions)
+  - [F5 - Score handling](#f5---score-handling)
+  - [F6 - Level handling](#f6---level-handling)
+  - [F7 - Recipe completion timer](#f7---recipe-completion-timer)
+  - [F8 - Recipe disappear timer](#f8---recipe-disappear-timer)
+  - [F9 - Gameplay Instructions](#f9---gameplay-instructions)
+- [Implementation Instructions](#implementation-instructions)
+- [Non-Functional Specifications](#non-functional-specifications)
+- [Summary of Test results](#summary-of-test-results)
+- [Known Issues and Risks](#known-issues-and-risks)
+- [Other Considerations](#other-considerations)
+
 # Introduction
 
 The project aims to deliver a VR experience intended for ‘pain relief’ category within Liminal Platform. The experience runs within Oculus Quest using Unity engine alongside Oculus platform Sidequest. As the project is mainly developed with Unity (written in C#), the project must utilize SDK provided by Liminal VR. All asynchronous developments are controlled using Git.

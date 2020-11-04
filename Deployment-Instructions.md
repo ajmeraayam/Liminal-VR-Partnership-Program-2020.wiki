@@ -1,3 +1,6 @@
+- [Single App](#single-app)
+- [Launch on Platform](#launch-on-platform)
+
 There are two purposes on deploying the experience into Oculus Quest, one is **running as a single app** for the experience solely inside Quest and **launching the experience into the platform** as one of the categories. To follow these steps, all pre-requisites requirements are needed and there are no existing errors.
 
 ## Single App
