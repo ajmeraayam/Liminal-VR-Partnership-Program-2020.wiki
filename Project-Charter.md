@@ -1,3 +1,12 @@
+- [Project Summary](#project-summary)
+- [Project Sponsor / Product Owners](#project-sponsor--product-owners)
+- [Stakeholders / End Users](#stakeholders--end-users)
+- [Appointment of Scrum Master](#appointment-of-scrum-master)
+- [Project Team Members](#project-team-members)
+- [Project Methodology and Approach](#project-methodology-and-approach)
+- [Project Governance](#project-governance)
+- [Project Scope & Deliverables](#project-scope--deliverables)
+
 # Project Summary
 
 Liminal VR is a neuroscience platform to deliver the user a virtual experience, offering from four categories of liminal experience: calm, energy, pain relief, and awe. The objective of this project is to create a VR experience chosen from one of the categories. The experience is developed with Unity game engine, ported into the platform that runs on Oculus Go or Oculus Quest (preferably Quest). The experience must also meet the criteria based on what the platform has to offer, as in accordance with the Psych docs Liminal VR provides. The Psych docs contain technical manual and description, written by a team of psychologist and neuroscientist, that will guide the development to prompt the user into the right emotional and cognition trance.
